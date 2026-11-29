@@ -1,6 +1,7 @@
 {
   "buildCommand": "npx convex deploy --cmd 'npm run build'",
   "routes": [
+    { "src": "^/[Rr][Ee][Ss][Uu][Mm][Ee]\\.[Pp][Dd][Ff]/?$", "status": 404 },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
